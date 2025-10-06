@@ -1,0 +1,17 @@
+{
+  "$schema": "../schemas/layout.v1.json",
+  "name": "left-panel",
+  "layout": [
+    { "block_id": "left_panel_bg" },
+    { "block_id": "avatar_circle" },
+    { "block_id": "header_name" },
+    { "block_id": "contact_info" },
+    { "block_id": "key_skills" },
+    { "block_id": "languages" },
+    { "block_id": "text_section" },
+    { "block_id": "projects" },
+    { "block_id": "education" }
+  ],
+  "frames": {},
+  "page": {}
+}
